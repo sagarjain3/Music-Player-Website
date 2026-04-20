@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+body{
+     background-color: black;
+}
+.login{
+    width: 30vw;
+    /* height: 50vh; */
+    background-color:white;
+    margin: 200px auto;
+    border-radius: 5px;
+    padding: 20px;
+}
+.login h3{
+    text-align: center;
+    font-weight: 700;
+    font-size: 35px;
+    
+}
+label{
+    display: block;
+    font-size: 25px;
+    font-weight: 500;
+    margin: 10px 0;
+}
+input{
+    width: 100%;
+    font-size: 20px;
+    border-radius: 10px;
+    outline: unset;
+    border: 1px solid gold;
+    height: 40px;
+
+}
+#btn{
+    width: 100%;
+    background-color: blueviolet;
+    color: white;
+    font-size: 20px;
+    border-radius: 5px;
+    outline: unset;
+    margin-top: 20px;
+}
